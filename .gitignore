@@ -1,3 +1,5 @@
+.opencode
+graphify-out/
 data/
 # Python-generated files
 __pycache__/
